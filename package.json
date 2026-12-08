@@ -4,7 +4,7 @@
   "description": "Shared GTFS vocabularies (route types and families) for the gtfs.zone apps, as JSON, raw TypeScript and Python",
   "type": "module",
   "license": "Apache-2.0",
-  "packageManager": "pnpm@11.20.0",
+  "packageManager": "pnpm@11.29.0",
   "files": [
     "data",
     "ts"
