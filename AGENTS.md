@@ -36,10 +36,10 @@ pnpm vuln                   # osv-scanner on pnpm-lock.yaml and uv.lock
 
 ## Conventions
 
-- **Commits**: Conventional Commits, enforced by the `commit-msg` hook. Setup and
-  release are in [CONTRIBUTING.md](CONTRIBUTING.md).
-- **Releasing**: `cz bump` updates both `pyproject.toml` and `package.json`.
-  Push the tag as well as the commit (`--follow-tags`); consumers pin by tag.
+- **Commits**: Conventional Commits, enforced by the `commit-msg` hook, and
+  signed off (`git commit -s`). Setup is in [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Releases**: release-please keeps a release PR open on `main`; merging it
+  tags the release. Consumers pin by tag.
 - **Plans**: write plans to `CURRENT_PLAN.md` at the repo root as a
   checklist (`- [ ]`), ticked off as work lands. It is neither tracked nor
   gitignored: never stage or commit it.
