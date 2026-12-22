@@ -36,18 +36,3 @@ select = ["E", "F", "I", "UP", "B", "SIM", "ANN", "TC", "RUF"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/**" = ["ANN"]
-
-[tool.commitizen]
-name = "cz_conventional_commits"
-tag_format = "v$version"
-version_provider = "uv"
-version_files = [
-    "package.json:\"version\""
-]
-update_changelog_on_bump = true
-major_version_zero = true
-bump_message = "chore(release): bump version $current_version -> $new_version"
-annotated_tag = true
-pre_bump_hooks = [
-    "bash -c 'branch=$(git branch --show-current); [ \"$branch\" = \"main\" ] || { echo \"Error: cz bump must be run on main (currently on \\\"$branch\\\")\"; exit 1; }'",
-]
